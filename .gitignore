@@ -1,0 +1,47 @@
+# Claude / AI assistant files
+CLAUDE.md
+.claude/
+memory/
+.aider*
+.cursor/
+
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.ghc.environment.*
+*.hi
+*.o
+*.chi
+*.chs.h
+*.dyn_hi
+*.dyn_o
+*.prof
+*.aux
+*.hp
+*.tix
+cabal.project.local
+cabal.project.local~
+.HTF/
+.hpc/
+.hsenv
+.cabal-sandbox/
+cabal.sandbox.config
+
+# Stack (in case it's ever used)
+.stack-work/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+*.secret
